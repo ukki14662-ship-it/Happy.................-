@@ -1,0 +1,10 @@
+X [ERROR] Unterminated string literal
+
+    vite.config.js:5:13:
+      5 │   base: './",
+        ╵              ^
+
+[31mfailed to load config from C:\Users\Nobita\Documents\New project\birthday-celebration\vite.config.js[39m
+[2m9:47:22 pm[22m [31m[1m[vite][22m[39m Build failed with 1 error:
+vite.config.js:5:13: ERROR: Unterminated string literal
+[2m9:47:22 pm[22m [31m[1m[vite][22m[39m server restart failed

@@ -1,0 +1,24 @@
+
+> birthday-celebration-react@1.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m556[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m9:22:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/BirthdayButton.jsx, /src/index.css[22m
+[2m9:22:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/LetterModal.jsx, /src/index.css[22m
+[2m9:22:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/EnvelopeStep.jsx, /src/index.css[22m
+[2m9:22:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgeCounter.jsx, /src/index.css[22m
+[2m9:23:11 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AgeCounter.jsx, /src/index.css[22m
+[2m9:23:11 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AnimatedAvatar.jsx, /src/index.css[22m
+[2m9:23:11 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/EnvelopeStep.jsx, /src/index.css[22m
+[2m9:23:11 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/LetterModal.jsx, /src/index.css[22m
+[2m9:26:20 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/CurtainGate.jsx, /src/index.css[22m
+[2m9:47:22 pm[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:47:22 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m9:47:26 pm[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:47:26 pm[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:47:36 pm[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m9:47:36 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m9:47:36 pm[22m [36m[1m[vite][22m[39m server restarted.
